@@ -1,0 +1,21 @@
+Daily Assignment – XPath Locators and Functions (Selenium)
+
+1. reach rahul sharma using text
+//span[contains(text(),'Rahul Sharma')]
+
+2. reach 79999 using class
+(//p[@class='price'])[1]
+
+3. reach laptop using text and startswith
+//h3[text()='Laptop']
+//h3[starts-with(text(),'iPhone 15')]
+
+4. reach java from there go to table tag
+//td[contains(text(),'Java')]/parent::*/parent::*
+(//td[contains(text(),'Java')]/ancestor::*)[3]
+
+
+5. go to label i agree to terms using text() and contains
+//label[text()='I agree to terms and conditions']
+//label[contains(text(),'I agree to terms and conditions')]
+//label[starts-with(text(),'I')]
